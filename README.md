@@ -20,6 +20,11 @@ GrowthCortex combines a Next.js workspace with a Python FastAPI service. The UI 
 
 ## Architecture
 
+![growthcortex architecture map](docs/images/growthcortex-architecture.png)
+
+[Architecture notes](docs/architecture.md) · [Editable SVG](docs/images/growthcortex-architecture.svg)
+
+
 ```mermaid
 flowchart LR
   U[Founder] --> W[Next.js workspace]
