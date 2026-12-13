@@ -6,6 +6,12 @@
 
 <p align="center"><a href="https://github.com/kalyan870/growthcortex">Source repository</a> · Next.js 16 · React 19 · FastAPI · OpenAI</p>
 
+## Hosted landing page preview
+
+The public deployment currently opens to the product landing page. The authenticated planning dashboard is behind sign-in; this capture does not represent a generated strategy result.
+
+![GrowthCortex public landing page](docs/screenshots/growthcortex-live-landing.webp)
+
 ## Project overview
 
 GrowthCortex combines a Next.js workspace with a Python FastAPI service. The UI organizes startup analysis into dashboard, growth, competitor, content, analytics, and settings areas. Next.js route handlers proxy selected requests to the Python API; the Python backend contains the agent modules and analysis endpoints.
