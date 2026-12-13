@@ -1,5 +1,7 @@
 # GrowthCortex
 
+[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Fgrowthcortex-181717?style=flat-square&logo=github)](https://github.com/kalyan870/growthcortex) [![Primary language](https://img.shields.io/badge/Primary%20language-TypeScript-2563eb?style=flat-square)](https://github.com/kalyan870/growthcortex) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://startup-growth-copilot.vercel.app)
+
 <p align="center"><strong>An AI startup growth copilot for turning a company idea into a structured set of growth questions, experiments, and analytics.</strong></p>
 
 <p align="center"><a href="https://github.com/kalyan870/growthcortex">Source repository</a> · Next.js 16 · React 19 · FastAPI · OpenAI</p>
